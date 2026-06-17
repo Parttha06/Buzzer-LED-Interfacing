@@ -63,8 +63,3 @@ Or upload the code to a real Arduino:
 └── README.md
 ```
 
----
-
-## 📄 License
-
-This project is open source under the [MIT License](LICENSE).
